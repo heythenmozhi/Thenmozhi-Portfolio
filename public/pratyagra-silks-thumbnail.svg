@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+  <title id="title">Pratyagra Silks</title>
+  <desc id="desc">Illustrated silk saree shopping website thumbnail in ivory, deep green, and antique gold.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf7ee"/>
+      <stop offset="1" stop-color="#eee4d3"/>
+    </linearGradient>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a51f3d"/>
+      <stop offset=".45" stop-color="#76162f"/>
+      <stop offset="1" stop-color="#3e1024"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f4dca1" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff1c9" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#f4dca1" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="zari" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M24 4 29 19 44 24 29 29 24 44 19 29 4 24 19 19Z" fill="none" stroke="#d7b76b" stroke-width="2" opacity=".78"/>
+      <circle cx="24" cy="24" r="3" fill="#f0d694"/>
+    </pattern>
+    <clipPath id="cloth">
+      <path d="M720 100c92-36 180-5 215 61 31 58 11 105 103 157 45 26 82 55 99 99H720Z"/>
+    </clipPath>
+  </defs>
+  <rect width="1200" height="480" fill="url(#paper)"/>
+  <path d="M0 0h1200v74H0z" fill="#fffdf8"/>
+  <path d="M0 73.5h1200" stroke="#d8c9a8"/>
+  <text x="56" y="48" fill="#173d32" font-family="Georgia,serif" font-size="27" letter-spacing="1.7">PRATYAGRA SILKS</text>
+  <text x="722" y="44" fill="#4d554a" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">COLLECTIONS</text>
+  <text x="842" y="44" fill="#4d554a" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">OUR CRAFT</text>
+  <text x="970" y="44" fill="#4d554a" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">ABOUT</text>
+  <rect x="1085" y="20" width="67" height="34" rx="17" fill="#173d32"/>
+  <text x="1118" y="42" fill="#fffaf0" font-family="Arial,sans-serif" font-size="11" text-anchor="middle" letter-spacing="1">SHOP</text>
+  <text x="64" y="139" fill="#a37c36" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">HANDWOVEN HERITAGE · MODERN ELEGANCE</text>
+  <text x="60" y="212" fill="#183e33" font-family="Georgia,serif" font-size="53">Reviving tradition</text>
+  <text x="60" y="272" fill="#183e33" font-family="Georgia,serif" font-size="53">with a new touch.</text>
+  <text x="64" y="316" fill="#5d6258" font-family="Arial,sans-serif" font-size="17">Discover silk sarees woven with artistry,</text>
+  <text x="64" y="342" fill="#5d6258" font-family="Arial,sans-serif" font-size="17">care, and generations of Indian craft.</text>
+  <rect x="64" y="378" width="180" height="48" rx="4" fill="#173d32"/>
+  <text x="154" y="408" fill="#fffaf0" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" letter-spacing="1.4">EXPLORE SILKS</text>
+  <rect x="688" y="74" width="512" height="406" fill="#ded0b5"/>
+  <path d="M720 100c92-36 180-5 215 61 31 58 11 105 103 157 45 26 82 55 99 99H720Z" fill="url(#silk)"/>
+  <g clip-path="url(#cloth)">
+    <path d="M750 85 1085 430" stroke="url(#shine)" stroke-width="80" opacity=".6"/>
+    <path d="M712 373h440v38H712z" fill="url(#zari)"/>
+    <path d="M715 416h465v14H715z" fill="#d1ad5d"/>
+    <path d="M760 127c57 23 99 64 119 120M873 97c48 28 79 62 97 103M976 233c38 36 77 59 129 78" fill="none" stroke="#edcf80" stroke-width="2" opacity=".8"/>
+    <g fill="none" stroke="#e7ca7e" stroke-width="2" opacity=".9">
+      <path d="M829 210c-21-25-48-3-31 17 13 15 34 6 31-17Zm0 0c22-26 49-4 32 17-13 15-34 6-32-17Z"/>
+      <path d="M1011 292c-21-25-48-3-31 17 13 15 34 6 31-17Zm0 0c22-26 49-4 32 17-13 15-34 6-32-17Z"/>
+    </g>
+  </g>
+  <rect x="706" y="92" width="506" height="377" fill="none" stroke="#fff8e8" stroke-opacity=".5" stroke-width="2"/>
+  <text x="1170" y="451" fill="#fff4d7" font-family="Arial,sans-serif" font-size="10" text-anchor="end" letter-spacing="2">SILK · ZARI · HERITAGE</text>
+</svg>
